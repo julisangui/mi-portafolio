@@ -2,7 +2,8 @@ import AOS from "aos";
 import "aos/dist/aos.css";
 import { useEffect } from "react";
 import { TfiNewWindow } from "react-icons/tfi";
-
+import fondoUxUi from '../assets/fondo-UX-UI.png';
+import fondoTesting from '../assets/fondo-QA-Testing.jpg';
 
 const Proyectos = () => {
   useEffect(() => {
@@ -19,7 +20,7 @@ const Proyectos = () => {
         <h2 data-aos="zoom-in" data-aos-offset="150" className="titulo-proyectos">Proyectos</h2>
         <div data-aos="zoom-in" data-aos-offset="150" className="tarjetas-proyectos">
           <div className="tarjeta-proyecto">
-            <img src="/mi-portafolio/src/assets/fondo-UX-UI.png" />
+            <img src={fondoUxUi} />
             <h3>Proyectos de diseño UX/UI</h3>
             <p>
               Portafolio de trabajo en Figma donde se muestran todos mis proyectos personales como diseñador UX/UI.
@@ -30,7 +31,7 @@ const Proyectos = () => {
           </div>
 
           <div className="tarjeta-proyecto">
-            <img src="/mi-portafolio/src/assets/fondo-QA-testing.jpg" />
+            <img src={fondoTesting} />
             <h3>Proyectos de QA Testing</h3>
             <p>
               Repositorio de Github donde se almacena proyectos de QA testing hecho con Cypress

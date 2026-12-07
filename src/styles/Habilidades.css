@@ -1,15 +1,14 @@
 .contenedor-habilidades {
   display: flex;
   flex-direction: column;
+  justify-content: center;
   align-items: center;
-  min-height: 100vh;
-  height: auto;
+  height: 100vh;
 }
 
 .titulo-habilidades {
   color: aliceblue;
   text-align: center;
-  padding-top: 100px;
   margin-bottom: 60px;
   font-size: 2rem;
   font-weight: 200;
