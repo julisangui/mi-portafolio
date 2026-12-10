@@ -4,7 +4,7 @@ import { useEffect } from "react";
 import { TfiNewWindow } from "react-icons/tfi";
 import fondoUxUi from '../assets/fondo-UX-UI.png';
 import fondoTesting from '../assets/fondo-QA-Testing.jpg';
-import fondoDesarrolloWeb from '../assets/fondo-desarrollo.png';
+import fondoDesarrolloWeb from '../assets/fondo-Desarrollo.png';
 
 
 const Proyectos = () => {
