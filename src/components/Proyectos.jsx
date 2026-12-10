@@ -4,6 +4,8 @@ import { useEffect } from "react";
 import { TfiNewWindow } from "react-icons/tfi";
 import fondoUxUi from '../assets/fondo-UX-UI.png';
 import fondoTesting from '../assets/fondo-QA-Testing.jpg';
+import fondoDesarrolloWeb from '../assets/fondo-desarrollo.png';
+
 
 const Proyectos = () => {
   useEffect(() => {
@@ -28,6 +30,13 @@ const Proyectos = () => {
               maquetación y diseño web como forma de mostrar tanto mi extensión de habilidades en UX/UI como en desarrollo web. 
             </p>
             <a href="https://www.figma.com/files/team/1435879214214918684/folder/298769960?fuid=1435879212373696729" target="_blank">Ver proyectos<TfiNewWindow className="TfiNewWindow"/></a>
+          </div>
+
+          <div className="tarjeta-proyecto">
+            <img src={fondoDesarrolloWeb} />
+            <h3>Proyectos de Desarrollo</h3>
+            <p>Repositorio web donde se guardan proyectos de desarrollo web Vanilla, junto con una pagina web de resort hecho con React</p>
+            <a href="https://julisangui.github.io/pagina-principal-de-proyectos/">Ver proyectos<TfiNewWindow className="TfiNewWindow"/></a>
           </div>
 
           <div className="tarjeta-proyecto">
