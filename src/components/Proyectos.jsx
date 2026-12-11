@@ -35,7 +35,7 @@ const Proyectos = () => {
           <div className="tarjeta-proyecto">
             <img src={fondoDesarrolloWeb} />
             <h3>Proyectos de Desarrollo</h3>
-            <p>Repositorio web donde se guardan proyectos de desarrollo web Vanilla, junto con una pagina web de resort hecho con React</p>
+            <p>Repositorio web donde se guardan proyectos de desarrollo web Vanilla, junto con una pagina web de resort hecho con React.</p>
             <a href="https://julisangui.github.io/pagina-principal-de-proyectos/">Ver proyectos<TfiNewWindow className="TfiNewWindow"/></a>
           </div>
 
