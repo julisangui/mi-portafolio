@@ -28,8 +28,8 @@ const habilidades = [
 
 const habilidadesBlandas = [
 "Diseño UX/UI",
-"Desarrollo UI",
-"Testing manual/automatizado",
+"Maquetación y diseño web",
+"QA Testing",
 "Soporte técnico Nivel 1",
 "Inglés B1/B2 (intermedio)",
 "Microsoft Office",
